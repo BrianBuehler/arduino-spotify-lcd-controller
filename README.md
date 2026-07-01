@@ -23,6 +23,8 @@ Spotify controls are usually tied to a phone, keyboard, or on-screen app, which 
 
 Using an Arduino, push buttons, a rotary encoder, an LCD, and a Python connection to the Spotify Web API, the device allows users to control playback, adjust volume, mute/unmute, and view the current song and artist without switching windows or using a phone.
 
+For the gamers out there, you can use this device to mute your songs during lock-in moments. So if you're the last one standing on your team, you can just hit mute by pressing on the rotary encoder module, instead of switching tabs completely or having to do hand gymnastics to press fn + mute. I personally designed this to be good for Valorant, where having an easy mute button is super important.
+
 ## Hardware Used
 
 * Arduino Uno
